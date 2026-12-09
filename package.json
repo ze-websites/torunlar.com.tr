@@ -1,0 +1,14 @@
+{
+  "name": "torunlar-insaat",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Torunlar İnşaat & Mimarlık — Eleventy (11ty) statik web sitesi",
+  "scripts": {
+    "dev": "eleventy --serve",
+    "build": "eleventy",
+    "start": "eleventy --serve"
+  },
+  "devDependencies": {
+    "@11ty/eleventy": "^3.0.0"
+  }
+}

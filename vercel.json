@@ -1,0 +1,74 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "buildCommand": "npm run build",
+  "outputDirectory": "_site",
+  "cleanUrls": true,
+  "trailingSlash": false,
+  "redirects": [
+    {
+      "source": "/index.html",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/kurumsal/:slug.html",
+      "destination": "/kurumsal/:slug",
+      "permanent": true
+    },
+    {
+      "source": "/projeler/devam_eden_projeler.html",
+      "destination": "/projeler/devam_eden_projeler",
+      "permanent": true
+    },
+    {
+      "source": "/projeler/biten_projeler.html",
+      "destination": "/projeler/biten_projeler",
+      "permanent": true
+    },
+    {
+      "source": "/projeler/proje_detay/:id.html",
+      "destination": "/?proje=:id#projeler",
+      "permanent": false
+    },
+    {
+      "source": "/projeler/proje_detay/:id",
+      "destination": "/?proje=:id#projeler",
+      "permanent": false
+    },
+    {
+      "source": "/haberler.html",
+      "destination": "/haberler",
+      "permanent": true
+    },
+    {
+      "source": "/haberler/detay/:id.html",
+      "destination": "/haberler",
+      "permanent": false
+    },
+    {
+      "source": "/haberler/detay/:id",
+      "destination": "/haberler",
+      "permanent": false
+    },
+    {
+      "source": "/duyurular.html",
+      "destination": "/duyurular",
+      "permanent": true
+    },
+    {
+      "source": "/haritada_projelerimiz.html",
+      "destination": "/#harita",
+      "permanent": true
+    },
+    {
+      "source": "/haritada_projelerimiz",
+      "destination": "/#harita",
+      "permanent": true
+    },
+    {
+      "source": "/iletisim.html",
+      "destination": "/iletisim",
+      "permanent": true
+    }
+  ]
+}

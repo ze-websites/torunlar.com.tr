@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>{{ title or site.defaultTitle }}</title>
+  <meta name="description" content="{{ description or site.defaultDescription }}">
+  <link rel="shortcut icon" href="/favicon.ico" type="image/x-icon">
+  <link rel="icon" href="/favicon.ico" type="image/x-icon">
+
+  <!-- Modern Geometric & Corporate Typography (with full Turkish support) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="/assets/css/modern.css">
+</head>
+<body data-base="/">
+{% if showPreloader %}
+  <!-- ARCHITECTURAL PRELOADER CURTAIN -->
+  <div id="sitePreloader" class="preloader" aria-hidden="true">
+    <img src="/assets/img/logo-light.png" alt="{{ site.shortName }}" class="preloader-logo">
+    <div class="preloader-track"><div class="preloader-fill"></div></div>
+    <span class="preloader-caption">Torunlar İnşaat &amp; Mimarlık</span>
+  </div>
+{% endif %}
+{% include "partials/header.njk" %}
+
+  <main>
+{{ content | safe }}
+  </main>
+
+{% include "partials/footer.njk" %}
+{% include "partials/project-modal.njk" %}
+
+  <!-- FLOATING QUICK ACTION DOCK & BACK TO TOP -->
+  <div class="floating-dock">
+    <a href="tel:{{ site.phoneMainHref }}" class="float-call-btn" aria-label="Hemen Ara">
+      <span class="float-call-pulse"></span>
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+      <span class="call-label">Hemen Ara</span>
+    </a>
+    <button type="button" id="backToTopBtn" class="back-to-top" aria-label="Yukarı Çık">
+      <svg class="progress-ring" viewBox="0 0 48 48">
+        <circle class="ring-bg" cx="24" cy="24" r="21"></circle>
+        <circle class="ring-fg" cx="24" cy="24" r="21"></circle>
+      </svg>
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="18 15 12 9 6 15"/></svg>
+    </button>
+  </div>
+
+  <script src="/assets/js/modern.js"></script>
+</body>
+</html>

@@ -1,0 +1,55 @@
+  <!-- INTERACTIVE PROJECT GALLERY MODAL -->
+  <div id="projectModal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="modalTitleText">
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <div class="modal-header-title">
+          <h3 id="modalTitleText" data-modal-title>Proje Başlığı</h3>
+          <span class="status-badge status-ongoing" data-modal-badge>Devam Eden</span>
+        </div>
+        <button type="button" class="modal-close" data-modal-close aria-label="Kapat">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+        </button>
+      </div>
+
+      <div class="modal-body">
+        <div class="modal-gallery">
+          <div class="modal-stage">
+            <img src="" alt="Proje Görseli" data-modal-main-img>
+            <button type="button" class="stage-nav stage-prev" data-stage-prev aria-label="Önceki Görsel">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polyline points="15 18 9 12 15 6"/></svg>
+            </button>
+            <button type="button" class="stage-nav stage-next" data-stage-next aria-label="Sonraki Görsel">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polyline points="9 18 15 12 9 6"/></svg>
+            </button>
+            <span class="stage-counter" data-modal-counter>1 / 1</span>
+          </div>
+          <div class="modal-thumbs" data-modal-thumbs></div>
+        </div>
+
+        <div class="modal-info">
+          <p data-modal-desc></p>
+          <div class="modal-meta-list">
+            <div class="modal-meta-row">
+              <span>Konum</span>
+              <span data-modal-location>—</span>
+            </div>
+            <div class="modal-meta-row">
+              <span>Proje Türü</span>
+              <span data-modal-type>—</span>
+            </div>
+            <div class="modal-meta-row">
+              <span>Galeri</span>
+              <span data-modal-count>—</span>
+            </div>
+            <div class="modal-meta-row" style="flex-direction: column; gap: 4px;">
+              <span>Öne Çıkan Özellikler</span>
+              <span style="text-align: left; color: var(--cyan-400); font-weight: 500;" data-modal-highlights>—</span>
+            </div>
+          </div>
+          <button type="button" class="btn btn-primary" data-modal-quote>
+            Bu Proje Hakkında Bilgi Al
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>

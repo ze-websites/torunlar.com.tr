@@ -1,0 +1,23 @@
+{
+  "name": "Torunlar İnşaat & Mimarlık",
+  "shortName": "Torunlar İnşaat",
+  "domain": "www.torunlar.com.tr",
+  "year": 2026,
+  "defaultTitle": "Torunlar İnşaat & Mimarlık | Modern Konut, Mimari Proje ve Uygulama",
+  "defaultDescription": "Torunlar İnşaat & Mimarlık — İstanbul merkezli modern konut projeleri, mimari projelendirme, iç dizayn tasarım ve anahtar teslim tadilat uygulamaları.",
+  "address": "Sütlüce Mh. Talip Paşa Sk. No:30/A, Beyoğlu / İstanbul",
+  "addressLines": [
+    "Sütlüce Mh. Talip Paşa Sk. No:30/A",
+    "34445 Beyoğlu / İstanbul"
+  ],
+  "email": "info@torunlar.com.tr",
+  "phoneMain": "0212 255 89 91-92",
+  "phoneShort": "0212 255 89 91",
+  "phoneMainHref": "+902122558991",
+  "phoneSecondHref": "+902122558992",
+  "fax": "0212 255 73 50",
+  "mobile1": "0537 363 50 38",
+  "mobile1Href": "+905373635038",
+  "mobile2": "0532 768 78 03",
+  "mobile2Href": "+905327687803"
+}

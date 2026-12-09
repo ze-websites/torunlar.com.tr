@@ -1,0 +1,110 @@
+---
+layout: layouts/base.njk
+title: "İletişim | Torunlar İnşaat & Mimarlık"
+description: "Torunlar İnşaat merkez ofis adresi, telefon numaraları ve ücretsiz keşif/teklif iletişim formu. Beyoğlu / İstanbul."
+navKey: contact
+---
+
+  <section class="page-hero bg-blueprint">
+    <div class="container">
+      <div class="breadcrumb">
+        <a href="/">Anasayfa</a> / <span class="current">İletişim</span>
+      </div>
+      <h1>İletişim &amp; Ücretsiz Keşif</h1>
+      <p>Konut projeleri, mimari projelendirme, iç dizayn ve tadilat uygulamalarınız için Beyoğlu Sütlüce merkez ofisimizle iletişime geçin.</p>
+    </div>
+  </section>
+
+  <section id="iletisim" class="section section-subtle">
+    <div class="container">
+      <div class="contact-grid">
+        <div class="contact-info-card">
+          <h3>Merkez Ofis</h3>
+          <p>Projenizi yüz yüze değerlendirmek için Sütlüce’deki ofisimize her zaman bekleriz.</p>
+          <div class="contact-item-list">
+            <div class="contact-item">
+              <div class="contact-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></div>
+              <div>
+                <div class="contact-item-label">Adres</div>
+                <div class="contact-item-val">Sütlüce Mh. Talip Paşa Sk. No:30/A<br>34445 Beyoğlu / İstanbul</div>
+              </div>
+            </div>
+            <div class="contact-item">
+              <div class="contact-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg></div>
+              <div>
+                <div class="contact-item-label">Telefon &amp; Faks</div>
+                <div class="contact-item-val">
+                  <a href="tel:{{ site.phoneMainHref }}">0212 255 89 91</a> – <a href="tel:{{ site.phoneSecondHref }}">92</a><br>
+                  <span style="color: var(--ink-400);">Faks: {{ site.fax }}</span>
+                </div>
+              </div>
+            </div>
+            <div class="contact-item">
+              <div class="contact-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect width="14" height="20" x="5" y="2" rx="2"/><line x1="12" y1="18" x2="12.01" y2="18"/></svg></div>
+              <div>
+                <div class="contact-item-label">Mobil Hatlar</div>
+                <div class="contact-item-val">
+                  <a href="tel:{{ site.mobile1Href }}">{{ site.mobile1 }}</a><br>
+                  <a href="tel:{{ site.mobile2Href }}">{{ site.mobile2 }}</a>
+                </div>
+              </div>
+            </div>
+            <div class="contact-item">
+              <div class="contact-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg></div>
+              <div>
+                <div class="contact-item-label">E-Posta</div>
+                <div class="contact-item-val"><a href="mailto:{{ site.email }}">{{ site.email }}</a></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="contact-form-card">
+          <h3>İletişim Formu</h3>
+          <p>Mesajınızı iletin, teknik ekibimiz en kısa sürede dönüş yapsın.</p>
+          <form id="torunlarContactForm" novalidate>
+            <div class="form-grid">
+              <div class="form-group">
+                <label for="adSoyad">Adınız Soyadınız *</label>
+                <input type="text" id="adSoyad" class="form-control" placeholder="Adınız Soyadınız" required>
+              </div>
+              <div class="form-group">
+                <label for="telefon">Telefon Numaranız *</label>
+                <input type="tel" id="telefon" class="form-control" placeholder="05XX XXX XX XX" required>
+              </div>
+              <div class="form-group">
+                <label for="eposta">E-Posta Adresiniz</label>
+                <input type="email" id="eposta" class="form-control" placeholder="ornek@eposta.com">
+              </div>
+              <div class="form-group">
+                <label for="hizmet">Hizmet Alanı</label>
+                <select id="hizmet" class="form-control">
+                  <option value="Konut Projesi / Kentsel Dönüşüm">Konut Projesi / Kentsel Dönüşüm</option>
+                  <option value="Mimari Proje & Projelendirme">Mimari Proje &amp; Projelendirme</option>
+                  <option value="İç Dizayn & Ofis Tasarımı">İç Dizayn &amp; Ofis Tasarımı</option>
+                  <option value="Tadilat & Anahtar Teslim Uygulama">Tadilat &amp; Anahtar Teslim Uygulama</option>
+                </select>
+              </div>
+              <div class="form-group full">
+                <label for="mesaj">Mesajınız *</label>
+                <textarea id="mesaj" class="form-control" placeholder="Projeniz veya talebiniz hakkında detayları yazın..." required></textarea>
+              </div>
+            </div>
+            <div style="margin-top: 22px;">
+              <button type="submit" class="btn btn-primary">Mesajı Gönder</button>
+            </div>
+            <div id="formFeedback" class="form-feedback" role="status"></div>
+          </form>
+        </div>
+      </div>
+
+      <div style="margin-top: 44px;" class="map-frame-wrap">
+        <iframe
+          title="Torunlar İnşaat Beyoğlu Merkez Ofis"
+          src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d3008.794515156125!2d28.9463275!3d41.0516225!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x14cab0b19cfa89d3%3A0x200b8ec2ee3902f!2zU8O8dGzDvGNlIE1haGFsbGVzaSwgVGFsaXAgUGHFn2EgU2suIDMwYSwgMzQ0NDUgQmV5b8SfbHUvxLBzdGFuYnVs!5e0!3m2!1str!2str!4v1511029688791"
+          loading="lazy"
+          allowfullscreen>
+        </iframe>
+      </div>
+    </div>
+  </section>

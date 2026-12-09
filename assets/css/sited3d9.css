@@ -1,0 +1,188 @@
+h1, h2, h3, h4, h5, p, a {
+    font-family: 'Roboto Condensed', sans-serif;
+    color: #777272;
+}
+html {
+
+}
+body {
+    background-color: #202121;;
+}
+.carousel-inner>.item>img, .carousel-inner>.item>a>img {
+    width: 100%;
+}
+.navbar-nav {
+}
+.navbar-header {
+}
+
+ul, li {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+
+.mt15 {
+    margin-top:30px;
+}
+.mt10 { margin-top:10px; }
+.duyurular1 {
+    font-size: 1.3em;
+    background-color: #db3a3a;
+    color: #ffffff !important;
+    padding-top:5px;
+    padding-bottom: 5px;
+    font-family: 'Roboto Condensed', sans-serif;
+}
+.duyurular2 {
+    font-size: 1.3em;
+    background-color: #777272;
+    color: #ffffff;
+    font-weight: 200;
+    padding-top:5px;
+    padding-bottom: 5px;
+    font-family: 'Roboto Condensed', sans-serif;
+}
+.altsliders {
+}
+.projeharita {
+    padding-bottom: 15px;
+}
+.section-footer {
+    color :#ffffff;
+    background-color: #202121;
+    padding-bottom: 15px;
+}
+
+
+.digerprojelerimiz {
+
+}
+.digerprojelerimiz li a {
+    font-size: 1.2em;
+    line-height: 1.5em;
+
+    display: block;
+    -webkit-transition: all 200ms ease-in-out;
+    -moz-transition: all 200ms ease-in-out;
+    -o-transition: all 200ms ease-in-out;
+    transition: all 200ms ease-in-out;
+}
+.digerprojelerimiz li a:hover {
+    text-decoration: none;
+
+    margin-left:10px;
+}
+
+.kurumsalul {
+    margin-left: 15px;
+}
+.kurumsalul li a{
+    padding-left: 5px;
+    line-height: 30px;
+    display: block;
+    -webkit-transition: all 200ms ease-in-out;
+    -moz-transition: all 200ms ease-in-out;
+    -o-transition: all 200ms ease-in-out;
+    transition: all 200ms ease-in-out;
+}
+.kurumsalul li a:hover {
+    margin-left:10px;
+    color: #000000;
+    text-decoration: none;
+}
+.kurumsalul .aktif {
+    background-color: #eaeaea;
+}
+.kurumsalul .aktif:hover {
+}
+.kurumsalul .aktif::before {
+}
+
+.kurumsalanabaslik {
+    background-color: #727278;
+    color: #ffffff;
+    padding: 3px;
+    margin-top:15px;
+    font-weight: 300;
+}
+.sectionanabaslik {
+    background-color: #727278;
+    color: #ffffff;
+    padding: 3px;
+    margin-top:15px;
+    font-weight: 300;
+}
+
+.basinborder {
+    margin-top:15px;
+    -webkit-box-shadow: 2px 2px 3px 1px #727275;
+    box-shadow: 2px 2px 3px 1px #727275;
+}
+.basinborder img {
+    margin:0 auto;
+}
+
+.bgwhite {
+    background-color: #ffffff;
+}
+.projedetay {
+    background-color: #ffffff;
+}
+.projeharita {
+    background-color: #ffffff;
+}
+.duyurular {
+    background-color: #ffffff;
+}
+
+.fullwidth {
+    width: 100% !important;
+}
+
+.carousel-caption {
+    top : 10% !important;
+    left: 10% !important;
+    background-color: transparent !important;
+    font-size: 1.3em;
+    bottom: auto !important;
+    text-align: left !important;
+    display: inline;
+}
+.carousel-caption p {
+    text-shadow: none !important;
+    margin: 0 !important;
+    padding: 10px !important;
+    display: inline !important;
+    color : #ffffff;
+    background-color: #787272 !important;
+}
+
+.paddingleft0 {
+    padding-left: 0 !important;
+}
+
+.tadilat {
+    background-color: #ffffff;
+    padding: 30px 0;
+}
+.tadilat > .container {
+    border:none;
+    padding: 0 0;
+    background-color: #db3a3a;
+    /*
+    -webkit-box-shadow: 2px 2px 10px 3px #b8b8b8;
+    box-shadow: 2px 2px 10px 3px #b8b8b8;
+    */
+}
+
+.tadilat h4 {
+    /*
+    text-shadow: 1px 1px 0 rgba(0,0,0,0.2);
+    */
+    color: #ffffff;
+}
+.tadilat h4 a {
+    color: #ffffff;
+}

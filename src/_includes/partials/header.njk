@@ -1,0 +1,76 @@
+  <!-- TOP INFO BAR -->
+  <div class="topbar">
+    <div class="container topbar-inner">
+      <div class="topbar-items">
+        <span class="topbar-item">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          {{ site.address }}
+        </span>
+        <a href="mailto:{{ site.email }}" class="topbar-item">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+          {{ site.email }}
+        </a>
+      </div>
+      <div class="topbar-items">
+        <a href="tel:{{ site.phoneMainHref }}" class="topbar-item">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          {{ site.phoneMain }}
+        </a>
+        <a href="tel:{{ site.mobile1Href }}" class="topbar-item">{{ site.mobile1 }}</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- STICKY ARCHITECTURAL HEADER -->
+  <header class="site-header">
+    <div class="container navbar-inner">
+      <a href="/" class="brand-logo" aria-label="{{ site.shortName }} Anasayfa">
+        <img src="/assets/img/logo-light.png" alt="{{ site.shortName }}">
+      </a>
+
+      <nav class="nav-menu" aria-label="Ana Menü">
+        <a href="/" class="nav-link{% if navKey == 'home' %} active{% endif %}">Anasayfa</a>
+        <a href="/kurumsal/hakkimizda/" class="nav-link{% if navKey == 'corporate' %} active{% endif %}">Kurumsal</a>
+        <a href="/#hizmetler" class="nav-link">Hizmetler</a>
+        <a href="/projeler/devam_eden_projeler/" class="nav-link{% if navKey == 'projects' %} active{% endif %}">Projeler</a>
+        <a href="/haberler/" class="nav-link{% if navKey == 'press' %} active{% endif %}">Basın Odası</a>
+        <a href="/iletisim/" class="nav-link{% if navKey == 'contact' %} active{% endif %}">İletişim</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="tel:{{ site.phoneMainHref }}" class="nav-phone-pill">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          {{ site.phoneShort }}
+        </a>
+        <a href="/iletisim/" class="btn btn-primary btn-sm">Teklif Al</a>
+        <button type="button" class="mobile-toggle" data-mobile-open aria-label="Menüyü Aç">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- MOBILE DRAWER -->
+  <div class="mobile-drawer" data-mobile-drawer>
+    <div class="mobile-drawer-panel">
+      <div class="mobile-drawer-head">
+        <img src="/assets/img/logo-light.png" alt="{{ site.shortName }}">
+        <button type="button" class="mobile-close" data-mobile-close aria-label="Menüyü Kapat">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+        </button>
+      </div>
+      <nav class="mobile-nav-list">
+        <a href="/" class="{% if navKey == 'home' %}active{% endif %}">Anasayfa</a>
+        <a href="/kurumsal/hakkimizda/" class="{% if navKey == 'corporate' %}active{% endif %}">Kurumsal</a>
+        <a href="/#hizmetler">Hizmetlerimiz</a>
+        <a href="/projeler/devam_eden_projeler/" class="{% if page.url == '/projeler/devam_eden_projeler/' %}active{% endif %}">Devam Eden Projeler</a>
+        <a href="/projeler/biten_projeler/" class="{% if page.url == '/projeler/biten_projeler/' %}active{% endif %}">Biten Projeler</a>
+        <a href="/haberler/" class="{% if navKey == 'press' %}active{% endif %}">Basın Odası &amp; Duyurular</a>
+        <a href="/iletisim/" class="{% if navKey == 'contact' %}active{% endif %}">İletişim</a>
+      </nav>
+      <div class="mobile-drawer-footer">
+        <a href="tel:{{ site.phoneMainHref }}" class="btn btn-outline-light">{{ site.phoneMain }}</a>
+        <a href="/iletisim/" class="btn btn-primary">Ücretsiz Teklif Al</a>
+      </div>
+    </div>
+  </div>
